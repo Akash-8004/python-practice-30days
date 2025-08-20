@@ -1,0 +1,15 @@
+# ✅ Problem: Even and Odd Splitter
+# 🧠 Task:
+# Write a program that:
+
+# Asks the user to enter a list of integers, separated by commas (like: 5,12,7,8,3).
+
+# Converts the input into a list of integers.
+
+# Splits the list into two new lists:
+
+# One with even numbers
+
+# One with odd numbers
+
+# Prints both lists separately.

@@ -1,0 +1,6 @@
+# 🧠 Problem: Find Numbers with All Unique Digits
+# Input:
+# A list of integers entered by the user, separated by commas.
+
+# Goal:
+# From the list, print only those numbers that contain all unique digits (i.e., no repeated digits in that number).

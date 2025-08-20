@@ -1,0 +1,12 @@
+# ✅ Python Daily Challenge – Day 9
+# 🧩 Challenge: Use a Function to Check Prime Numbers in a List
+# 🧾 Task:
+# Write a function called is_prime(num) that:
+
+# Returns True if the number is prime.
+
+# Returns False otherwise.
+
+# Accept a list of integers from the user (comma-separated).
+
+# Use the function to filter out and print only the prime numbers from that list.

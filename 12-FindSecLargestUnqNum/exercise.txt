@@ -1,0 +1,13 @@
+#Challenge: Find the Second Largest Unique Number
+#Task:
+
+# Ask the user to input a list of integers separated by commas.
+# Remove duplicates.
+# Find and print the second largest unique number.
+# If there's no second largest, print a message like "Not enough unique numbers".
+
+#Example:
+# Input:
+# Enter numbers separated by commas: 4, 7, 1, 7, 4, 9, 2
+# Output:
+# Second largest unique number is: 7

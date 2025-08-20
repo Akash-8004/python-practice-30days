@@ -1,0 +1,10 @@
+# 🧠 Challenge: Character Type Count
+# Task:
+# Write a Python program that takes a sentence as input and counts the number of:
+
+# Alphabets (a–z, A–Z)
+
+# Digits (0–9)
+# Spaces
+
+# Special characters (anything else)

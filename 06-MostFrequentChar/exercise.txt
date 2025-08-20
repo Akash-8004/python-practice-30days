@@ -1,0 +1,13 @@
+# 🧩 Challenge: Find the Most Frequent Character
+# 🧾 Task:
+# Write a Python program that:
+
+# Takes a string input from the user.
+
+# Ignores case (treat uppercase and lowercase as the same).
+
+# Counts how many times each character appears.
+
+# Prints the character that appears the most and how many times.
+#string =   Suppose I have Method A that I want to stub
+#Most frequent character: l (3 times)

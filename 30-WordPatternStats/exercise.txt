@@ -1,0 +1,17 @@
+# 🧠 Day 30 Challenge – Word Pattern Stats
+# Objective:
+# Write a program that:
+# Takes a sentence as input.
+# Cleans punctuation and converts to lowercase.
+# Finds and prints:
+# Total number of unique words
+# The most frequent word(s)
+# All words grouped by their length (like {2: ['is', 'an'], 5: ['apple', 'grape']})
+
+# 📥 Example Input:
+# Enter a sentence: This is a test. This test is only a test!
+# ✅ Expected Output:
+# Unique words: 5
+# Most frequent word(s): test (3 times)
+# Words grouped by length:
+# {4: ['this', 'test', 'this', 'test', 'test'], 2: ['is'], 1: ['a'], 4: ['only']}

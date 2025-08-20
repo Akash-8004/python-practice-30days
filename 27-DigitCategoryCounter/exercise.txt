@@ -1,0 +1,21 @@
+# 🔢 Day 27 Challenge – Digit Category Counter
+# Objective:
+# Write a Python program that:
+
+# Takes a string of mixed characters (letters, numbers, symbols).
+# Extracts all the digits.
+# Counts:
+# How many digits are even
+# How many are odd
+# How many are prime (2, 3, 5, 7)
+
+# 📥 Example Input:
+# Enter a string: Order#2023 arrived at 9pm on 5/7/2024!
+# ✅ Expected Output:
+# Even digits: 4
+# Odd digits: 4
+# Prime digits: 4
+# Digits present: 2, 0, 2, 3, 9, 5, 7, 2, 4
+# Even: 2, 0, 2, 2, 4 → 4
+# Odd: 3, 9, 5, 7 → 4
+# Prime: 2, 2, 3, 5, 7 → 4 unique primes (you can count total or unique — your choice)

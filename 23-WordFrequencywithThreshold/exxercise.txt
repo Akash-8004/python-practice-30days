@@ -1,0 +1,19 @@
+# ✅ Day 24 Challenge – Word Frequency with Threshold
+# Write a Python program that:
+
+# Takes a sentence as input.
+
+# Converts it to lowercase and removes punctuation.
+
+# Splits it into words.
+
+# Counts the frequency of each word.
+
+# Only prints words that appear more than once, sorted by frequency (descending).
+
+# 🔧 Sample Input:
+# Enter a sentence: Data science is fun. Data is powerful. Fun is good!
+# ✅ Expected Output:
+# is: 3
+# data: 2
+# fun: 2

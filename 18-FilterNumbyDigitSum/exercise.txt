@@ -1,0 +1,17 @@
+# 🚀 Day 20 Python Challenge – "Digit Sum Filter" 🔢
+
+# 🧪 Challenge: Filter Numbers by Digit Sum
+# You're given a list of integers separated by commas.
+# Your task is to filter and print only those numbers whose digits sum up to an even number.
+
+# ✅ Example Input:
+
+# Enter numbers: 123, 45, 88, 19, 100
+# ✅ Expected Output:
+
+# Numbers with even digit sum: [123, 88, 100]
+# 💡 Explanation:
+# 123 → 1+2+3 = 6 ✅
+# 45 → 4+5 = 9 ❌
+# 88 → 8+8 = 16 ✅
+# 19 → 1+9 = 10 ✅

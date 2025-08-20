@@ -1,0 +1,19 @@
+# 🧠 Day 26 Challenge – Word Ending Counter
+# Objective:
+# Write a Python program that:
+# Takes a sentence as input.
+# Removes punctuation and converts to lowercase.
+# Counts how many words end with:
+
+# 'ing'
+# 'ed'
+# 'ly'
+
+# Displays the count for each.
+
+# 📥 Example Input:
+# Enter a sentence: She was running quickly and finished hurriedly.
+# ✅ Expected Output:
+# Words ending with 'ing': 1
+# Words ending with 'ed': 1
+# Words ending with 'ly': 2

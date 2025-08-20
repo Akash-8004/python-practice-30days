@@ -1,0 +1,16 @@
+# 🧠 Challenge: Find the Most Common Digit in a Number
+# 🔧 Task:
+# Ask the user to enter a positive integer number.
+
+# Count how many times each digit (0–9) appears in the number.
+
+# Print the digit that occurs the most along with how many times it appears.
+
+# ✅ Example:
+# Input:
+
+
+# Enter a number: 771452327
+# Output:
+
+# Most frequent digit: 7 (3 times)

@@ -1,0 +1,11 @@
+# 🧠 Day 5 Problem: Remove Duplicates & Sort
+# ✅ Task:
+# Write a Python program that:
+
+# Takes a list of integers from the user (comma-separated).
+
+# Removes all duplicate values.
+
+# Sorts the numbers in ascending order.
+
+# Prints the cleaned-up list.

@@ -1,0 +1,17 @@
+# 🔍 Day 25 Challenge: Longest Word Finder
+# Task:
+# Write a Python program that takes a sentence as input and returns:
+
+# The longest word(s) in the sentence
+
+# Their length
+
+# How many times each longest word appears
+
+# ✅ Example Input:
+# Enter a sentence: Python is an amazing programming language
+
+# ✅ Expected Output:
+# Longest word(s): programming, language (11 characters)
+# 'programming' appears 1 time
+# 'language' appears 1 time

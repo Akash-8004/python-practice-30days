@@ -1,0 +1,7 @@
+# 🧠 Challenge: Find All Duplicate Numbers in a List
+# 🔧 Task:
+# Ask the user to enter a list of integers separated by commas.
+
+# Your program should identify which numbers appear more than once.
+
+# Print the list of duplicate numbers (no repeats in the result).

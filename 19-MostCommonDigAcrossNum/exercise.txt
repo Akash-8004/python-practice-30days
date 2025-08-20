@@ -1,0 +1,13 @@
+# 🚀 Day 21 Python Challenge – “Find the Most Common Digit Across Numbers” 🔢
+# 🧪 Challenge:
+# You're given a list of positive integers separated by commas.
+# Your task is to find the digit (0–9) that appears most frequently across all the numbers.
+
+# ✅ Example Input:
+# Enter numbers: 123, 456, 789, 123
+# ✅ Expected Output:
+# Most frequent digit(s): 1, 2, 3 (2 times)
+# 💡 Instructions:
+# Treat all numbers as digit sequences.
+# Count frequency of each digit across all numbers.
+# If there's a tie, print all tied digits.
